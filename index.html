@@ -1,0 +1,88 @@
+```html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Tetris</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="left-panel">
+
+        <h2>HOLD</h2>
+
+        <canvas id="hold" width="120" height="120"></canvas>
+
+        <div class="scoreBox">
+            <h3>PUNTOS</h3>
+            <p id="score">0</p>
+
+            <h3>NIVEL</h3>
+            <p id="level">1</p>
+
+            <h3>LÍNEAS</h3>
+            <p id="lines">0</p>
+        </div>
+
+    </div>
+
+    <div class="center">
+
+        <canvas id="tetris" width="300" height="600"></canvas>
+
+        <div class="buttons">
+
+            <button id="startBtn">Iniciar</button>
+
+            <button id="pauseBtn">Pausa</button>
+
+            <button id="restartBtn">Reiniciar</button>
+
+        </div>
+
+        <div class="controls">
+
+            <h3>Controles</h3>
+
+            <p>← → Mover</p>
+
+            <p>↑ Rotar</p>
+
+            <p>↓ Caída rápida</p>
+
+            <p>Espacio = Hard Drop</p>
+
+            <p>C = Hold</p>
+
+            <p>P = Pausa</p>
+
+        </div>
+
+    </div>
+
+    <div class="right-panel">
+
+        <h2>SIGUIENTES</h2>
+
+        <canvas id="next" width="120" height="360"></canvas>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
+```
